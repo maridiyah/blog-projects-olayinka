@@ -1,0 +1,35 @@
+@import url(https://fonts.google.com/specimen/Figtree);
+
+.{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: 'figtree';
+    font-weight: 500;
+    background-color: hsl(47, 88%, 63%);
+    display: flex;
+    justify-content: center;
+}
+
+.card{
+    background-color: hsl(0, 0%, 100%);
+    width: 350px;
+    border-radius: 10px;
+    padding: 24px;
+    border: 1px solid hsl(0, 0%,0%);
+}
+
+.card img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card p .main{
+    color: hsl(0, 0%, 100%);
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin: 20px;
+}
