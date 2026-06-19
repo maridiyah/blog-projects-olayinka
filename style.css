@@ -27,9 +27,41 @@ body{
     border-radius: 10px;
 }
 
+.sp{
+    background-color: hsl(47, 88%, 63%);
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-weight: 800;
+    margin: 20px 0;
+}
 .card p .main{
     color: hsl(0, 0%, 100%);
     font-size: 1.2rem;
     font-weight: 700;
     margin: 20px;
+}
+
+.card h2{
+    margin: 12px 0;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.card p .content{
+    color: hsl(0, 0%, 42%);
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.greg{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 800;
+}
+ 
+.greg img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
 }
