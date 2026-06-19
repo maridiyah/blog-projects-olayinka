@@ -28,11 +28,10 @@ body{
 }
 
 .sp{
-    background-color: hsl(47, 88%, 63%);
-    padding: 4px 12px;
+    background-color: hsl(47, 88%, 63%);;
     border-radius: 4px;
     font-weight: 800;
-    margin: 20px 0;
+    margin: 12px 0;
 }
 .card p .main{
     color: hsl(0, 0%, 100%);
